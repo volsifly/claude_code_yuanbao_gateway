@@ -1,0 +1,5 @@
+node_modules/
+.env
+.yuanbao-uploads/
+config.json
+.claude-sessions.json

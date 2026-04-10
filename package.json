@@ -1,0 +1,16 @@
+{
+  "name": "claude_code_gateway",
+  "version": "1.0.0",
+  "description": "Bridge Yuanbao Bot messages to Claude Code CLI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --check index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openclaw-plugin-yuanbao": "^2.8.0"
+  }
+}
