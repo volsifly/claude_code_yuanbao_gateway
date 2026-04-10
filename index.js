@@ -11,7 +11,7 @@ import { downloadMediasToLocalFiles } from 'openclaw-plugin-yuanbao/dist/src/med
 
 const DEFAULT_WS_URL = 'wss://bot-wss.yuanbao.tencent.com/wss/connection';
 const DEFAULT_API_DOMAIN = 'bot.yuanbao.tencent.com';
-const DEFAULT_CLAUDE_ARGS = ['-p'];
+const DEFAULT_CLAUDE_ARGS = ['-p', '--allow-dangerously-skip-permissions'];
 const MAX_OUTPUT_CHARS = 12000;
 const HEARTBEAT_RUNNING = 1;
 const HEARTBEAT_FINISH = 2;
